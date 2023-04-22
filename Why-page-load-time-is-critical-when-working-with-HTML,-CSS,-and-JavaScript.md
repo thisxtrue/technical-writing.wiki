@@ -1,3 +1,8 @@
+# Table of Contents
+1. [Summary](#Why-page-load-time-is-critical-when-working-with-HTML%2C-CSS%2C-and-JavaScript/_edit#summary)
+2. [Detailed Overview](#Why-page-load-time-is-critical-when-working-with-HTML%2C-CSS%2C-and-JavaScript/_edit#detailed-overview)
+
+
 ## Summary
 
 Load time is a critical issue when working with HTML, CSS, and JavaScript together. If these files are not optimized for performance, they can significantly increase the load time of a web page, leading to poor user experience (UX) and bad SEO performance.
