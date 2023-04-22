@@ -4,7 +4,7 @@ Load time is a critical issue when working with HTML, CSS, and JavaScript togeth
 
 ## Detailed Overview
 
-When a webpage is loaded, the browser must download and parse all the HTML, CSS, and JavaScript files associated with it. The larger and more complex these files are, the longer it takes for the webpage to load. This can be especially problematic for users on slow or unreliable internet connections, or for users accessing the webpage on mobile devices.
+When a web page is loaded, the browser must download and parse all the HTML, CSS, and JavaScript files associated with it. The larger and more complex these files are, the longer it takes for the webpage to load. This can be especially problematic for users on slow or unreliable internet connections, or for users accessing the webpage on mobile devices.
 
 There are several factors that can contribute to slow load times when working with HTML, CSS, and JavaScript together. These include:
 
