@@ -22,5 +22,14 @@ To optimize load times, it's important to follow best practices for web developm
 
 For example, suppose a website has a large JavaScript file that is required for the webpage to function properly. If this file is not optimized for performance, it can significantly increase the load time of the webpage. Users may experience slow load times, or the webpage may not load at all if their internet connection is slow or unreliable. By optimizing the JavaScript file and using asynchronous loading, it's possible to reduce load times and provide a better user experience.
 
+![JavaScript_File_Performance_Code1](https://user-images.githubusercontent.com/131423470/233751826-66f16517-0286-4c6f-97df-f917ef1c3e17.png)
 
+In the example above, the JavaScript files are loaded at the bottom of the web page, after the main content has loaded. This is because JavaScript files can block the rendering of HTML and CSS, and delaying their loading can significantly improve the perceived load time of the webpage.
 
+You can also use asynchronous loading techniques to further optimize the loading of JavaScript files. Like this:
+
+![JavaScript_File_Performance_Code2](https://user-images.githubusercontent.com/131423470/233751935-81fc3cb4-2684-4010-b51a-cfbdf4cc13bc.png)
+
+In the example above, the **async** attribute is used to load the JavaScript files asynchronously, which allows the web page to continue loading even if the JavaScript files haven't finished loading yet. However, this technique may not be suitable for all types of JavaScript files, as some scripts may depend on others to function properly.
+
+Note that these are just examples of techniques that can be used to optimize the loading of JavaScript files, and there may be other methods that are more appropriate for specific use cases. Additionally, it's important to test and benchmark the web page's performance to determine which optimizations provide the best results.
