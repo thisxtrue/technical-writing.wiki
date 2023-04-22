@@ -19,7 +19,7 @@ There are several factors that can contribute to slow load times when working wi
 Here are some common cache headers and their recommended settings:
 
 `Cache-Control: max-age`
-This header specifies the amount of time (in seconds) that the asset should be cached in the browser. For example, setting Cache-Control: max-age=86400 would tell the browser to cache the asset for 24 hours.
+This header specifies the amount of time (in seconds) that the asset should be cached in the browser. For example, setting `Cache-Control: max-age=86400` would tell the browser to cache the asset for 24 hours.
 
 `Cache-Control: public`
 This header tells the browser that the asset can be cached by any intermediary caches (such as a CDN) and not just the browser cache. This can improve the performance of the web page by allowing the asset to be served from a nearby cache instead of the origin server.
