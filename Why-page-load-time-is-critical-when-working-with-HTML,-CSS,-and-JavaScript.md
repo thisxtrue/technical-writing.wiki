@@ -1,6 +1,7 @@
 # Table of Contents
-1. [Summary](#Why-page-load-time-is-critical-when-working-with-HTML%2C-CSS%2C-and-JavaScript/_edit#summary)
-2. [Detailed Overview](#Why-page-load-time-is-critical-when-working-with-HTML%2C-CSS%2C-and-JavaScript/_edit#detailed-overview)
+1. [Summary](#summary)
+2. [Detailed Overview](#Detailed-Overview)
+3. [Example](#example)
 
 
 ## Summary
