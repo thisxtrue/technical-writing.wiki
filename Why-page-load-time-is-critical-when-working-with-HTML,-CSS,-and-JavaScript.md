@@ -66,6 +66,6 @@ Note that these are just examples of techniques that can be used to optimize the
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=6ckTVIpuCu8">
-         <img src="https://img.youtube.com/vi/6ckTVIpuCu8.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/6ckTVIpuCu8/0.jpg" style="width:100%;">
       </a>
 </div>
