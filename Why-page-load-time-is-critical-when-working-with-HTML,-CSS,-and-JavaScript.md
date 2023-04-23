@@ -53,3 +53,11 @@ You can also use asynchronous loading techniques to further optimize the loading
 In the example above, the **async** attribute is used to load the JavaScript files asynchronously, which allows the web page to continue loading even if the JavaScript files haven't finished loading yet. However, this technique may not be suitable for all types of JavaScript files, as some scripts may depend on others to function properly.
 
 Note that these are just examples of techniques that can be used to optimize the loading of JavaScript files, and there may be other methods that are more appropriate for specific use cases. Additionally, it's important to test and benchmark the web page's performance to determine which optimizations provide the best results.
+
+## Video References
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=1rjBtsLTLLY">
+         <img src="https://img.youtube.com/vi/1rjBtsLTLLY/0.jpg" style="width:100%;">
+      </a>
+</div>
