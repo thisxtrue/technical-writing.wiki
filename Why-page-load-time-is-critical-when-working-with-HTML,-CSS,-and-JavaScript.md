@@ -73,7 +73,23 @@ Note that these are just examples of techniques that can be used to optimize the
 ***
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=6ckTVIpuCu8">
-         <img src="https://img.youtube.com/vi/6ckTVIpuCu8/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=eDd6Y6Z50Mg">
+         <img src="https://img.youtube.com/vi/eDd6Y6Z50Mg/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+***
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=9DqbnjEidXc">
+         <img src="https://img.youtube.com/vi/9DqbnjEidXc/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+***
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=8VoCua-dEu0">
+         <img src="https://img.youtube.com/vi/8VoCua-dEu0/0.jpg" style="width:100%;">
       </a>
 </div>
